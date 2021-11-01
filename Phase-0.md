@@ -5,7 +5,7 @@ _Phase 0 - Due: October 15, 2021_
 
 ## Picking the Domain
 Domain Name: Matchmaker
-* Player Representation - keeping track of stats/%wins + name, picture, age, bio
+* Player Representation - _keeping track of stats/%wins + name, picture, age, bio_
 > * Availability
 > * Location (proximity)
 > * Skill level (NTRP/UTR)
@@ -14,7 +14,7 @@ Domain Name: Matchmaker
 * Messaging feature
 * Court data
 * Rating feature (Feedback)
-* Scheduling feature (Scheduler) - linked to Player availability
+* Scheduling feature (Scheduler) - _linked to Player availability_
 > * Save past matches
 > * See who you played with in the past
 > * Court Availability Probability Calendar
@@ -23,33 +23,36 @@ Domain Name: Matchmaker
 
 ## Specifications
 **Entity Classes**
-a. Game
-b. Player
-c. Court Data
+1. Game
+2. Player
+3. Court Data
+
 **Use Case Classes**
-a. matchMaker ←→ match log
+1. matchMaker ←→ match log
 > Game + Player + Court Data
-b. Scheduling Feature = Entity
+2. Scheduling Feature = Entity
 > Break up into:
 > > i. Location scheduling
 > > ii. Player scheduling
+
 **Controller**
-a. Manager
+1. Manager
+
 **Basic Command Line Interface**
-a. Search for a match/court/location
+1. Search for a match/court/location
 
 ## Specification
-Running the program allows users to swipe through potential tennis players to match with, prioritized by location and skill level.
-Users have the ability to create profiles detailing personal information, tennis skill levels and availability, that is displayed to other potential matches.
-When a mutual match is made (both users independently choose to match with the other), users have the ability to instant message each other, see information about their overlapping availability, and schedule matches.
-From their profile, users can also see a list of their upcoming matches, their past matches, as well as personal statistics about their wins and losses. 
+* Running the program allows users to swipe through potential tennis players to match with, prioritized by location and skill level.
+* Users have the ability to create profiles detailing personal information, tennis skill levels and availability, that is displayed to other potential matches.
+* When a mutual match is made (both users independently choose to match with the other), users have the ability to instant message each other, see information about their overlapping availability, and schedule matches.
+* From their profile, users can also see a list of their upcoming matches, their past matches, as well as personal statistics about their wins and losses. 
 
 ## Walkthrough
 Our user launches our app for the first time, and is prompted to create a player profile detailing their name, age, location, a bio, phone number, skill level and their availability. Once their profile is complete, our user is presented with algorithmically-determined player matches (based on match requests, availability, location and skill level), presented one at a time, with the option to either pass on or request to play with that player. If a player is passed on, the next potential player is presented; if a user requests to play with a player, a match is only created if both players have requested to play with each other.
 
 Once a match is created, both users’ contact information is shared to each other.* It is up to the players to determine when, where, and how (singles vs. doubles) to play. To help with this process, a scheduling feature is displayed on the same page, highlighting overlaps in availability. When a consensus is reached, the user can officially schedule a game by choosing a time through the scheduling feature and input additional details such as date, time and the court location. Returning to the user’s home page, the user has the option to view a log of their upcoming matches, as well as the past matches they have played along with statistics about their play history (e.g. % of games won).
 
-_We understand that this is bad design, and issues a safety risk for users. This is currently a step only performed within the closed group of developers and will be modified to a more safe option in Phase 1. _
+_We understand that this is bad design, and issues a safety risk for users. This is currently a step only performed within the closed group of developers and will be modified to a more safe option in Phase 1._
 
 
 ## Progress Report
